@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Astronaut
+Description=A modern SDDM theme
+Author=Keyitdev
+License=GPL-3.0
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=Themes/config.conf
+Theme-Id=sddm-astronaut-theme
+Theme-API=2.0
+QtVersion=6
