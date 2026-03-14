@@ -1,0 +1,8 @@
+width=700
+height=400
+location=center
+show=drun
+prompt=Search
+allow_markup=true
+hide_scroll=true
+gtk_dark=true

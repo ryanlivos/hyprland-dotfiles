@@ -1,0 +1,100 @@
+@define-color foreground #eeeeee;
+@define-color foreground-inactive #aaaaaa;
+@define-color panel rgba(0, 0, 0, 0.65);
+@define-color selected rgba(255, 255, 255, 0.10);
+@define-color input-bg rgba(255, 255, 255, 0.06);
+@define-color border rgba(255, 255, 255, 0.08);
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    padding: 0;
+    margin: 0;
+    outline: none;
+    box-shadow: none;
+}
+
+window {
+    background-color: transparent;
+    margin: 10px;
+}
+
+#outer-box {
+    background-color: @panel;
+    border: 1px solid @border;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+#input {
+    color: @foreground;
+    background-color: @input-bg;
+    border: none;
+    border-radius: 14px;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    outline: none;
+    box-shadow: none;
+}
+
+#scroll {
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+#inner-box {
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+#entry {
+    color: @foreground;
+    background-color: transparent;
+    border: none;
+    border-radius: 14px;
+    padding: 8px 12px;
+    margin: 3px 0;
+    outline: none;
+    box-shadow: none;
+}
+
+#entry:selected {
+    background-color: @selected;
+    color: @foreground;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+#entry:selected #text {
+    color: @foreground;
+}
+
+#text {
+    color: inherit;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+#img {
+    margin-right: 10px;
+}
+
+#input placeholder {
+    color: @foreground-inactive;
+}
+
+*:focus {
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
+
+:selected {
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
